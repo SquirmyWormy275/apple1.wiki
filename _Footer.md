@@ -1,1 +1,1 @@
-[Project repository](https://github.com/SquirmyWormy275/apple1) · [Current status](https://github.com/SquirmyWormy275/apple1/blob/main/docs/STATUS.md) · [Reviewed wiki sources](https://github.com/SquirmyWormy275/apple1/tree/main/wiki)
+[Project repository](https://github.com/SquirmyWormy275/apple1) · [Current status](https://github.com/SquirmyWormy275/apple1/blob/main/docs/STATUS.md) · [Wiki sources](https://github.com/SquirmyWormy275/apple1/tree/main/wiki) · [Native course verification](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/validation/README.md)

@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # Development journal
 
 This is a short reading guide to project milestones. The linked records retain
@@ -24,5 +26,3 @@ choices and evidence. Historical plans and acceptance reports are retained;
 source publication does not imply a new deployment or a repeated hardware test.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: negative results](https://github.com/SquirmyWormy275/apple1/wiki/Negative-Results) · [Next: project highlights](https://github.com/SquirmyWormy275/apple1/wiki/Project-Highlights)
-
-<!-- Published from source wiki/Development-Journal.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->

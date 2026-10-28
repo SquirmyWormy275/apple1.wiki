@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # How the software fits together
 
 The key design choice is to check execution independently of model-generated
@@ -57,5 +59,3 @@ storage and startup behavior, use the
 [deployment closeout](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md).
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: what is NEURAL1?](https://github.com/SquirmyWormy275/apple1/wiki/What-is-NEURAL1) · [Next: experiments](https://github.com/SquirmyWormy275/apple1/wiki/Experiments-and-Discoveries)
-
-<!-- Published from source wiki/Architecture.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->

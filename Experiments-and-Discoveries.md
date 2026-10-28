@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # Experiments and results
 
 Each family poses a question under a different constraint. Their names describe
@@ -41,5 +43,3 @@ Continue with [negative results](https://github.com/SquirmyWormy275/apple1/wiki/
 [researcher guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Researchers) before planning a comparison.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: architecture](https://github.com/SquirmyWormy275/apple1/wiki/Architecture) · [Next: reproducing results](https://github.com/SquirmyWormy275/apple1/wiki/Reproducing-Results)
-
-<!-- Published from source wiki/Experiments-and-Discoveries.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->

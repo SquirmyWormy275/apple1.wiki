@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # Apple-1 project wiki
 
 Welcome. This project combines a Replica 1 Plus collection, Apple-1 programming
@@ -13,7 +15,10 @@ directly on GitHub or in a checkout.
 
 The [worked textbook](https://github.com/SquirmyWormy275/apple1/wiki/Textbook) provides 13 teaching chapters,
 companions for all 42 lessons, eight local-model labs, and 36 feature examples.
-Its 86 runnable examples include captured output and images. The
+Its 100 runnable examples include captured output and images, deeper CPU
+tutorials, and fresh local-model/Pi records. Use the
+[course guide](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/course-guide.md) or
+[native walkthrough](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/native/README.md). The
 [coverage register](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/coverage.md) distinguishes actual host/virtual
 execution, fixtures, retained native records, and operator-only procedures.
 
@@ -56,5 +61,3 @@ integration are different workstreams. Read [current status](https://github.com/
 for their scope and remaining work.
 
 [Project home](https://github.com/SquirmyWormy275/apple1/blob/main/README.md) · [Next: your first five minutes](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md)
-
-<!-- Published from wiki/Home.md at 0232d31f7ff46993a5c475cf43f0553329d9a947. -->

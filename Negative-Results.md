@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # Negative results and lessons learned
 
 Failures help define what the system and experiments can establish. This page
@@ -29,5 +31,3 @@ defines the recording expectations. The
 limit the conclusion you can draw.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: researcher guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Researchers) · [Next: development journal](https://github.com/SquirmyWormy275/apple1/wiki/Development-Journal)
-
-<!-- Published from source wiki/Negative-Results.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->

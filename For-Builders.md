@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # For builders and collection visitors
 
 Choose the part of the project you want to explore. Reading the collection
@@ -38,5 +40,3 @@ For normal operation on the already commissioned Pi, use the
 version notes. Source publication does not reinstall that machine.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Related: engineering highlights](https://github.com/SquirmyWormy275/apple1/wiki/Project-Highlights) · [Next: artwork and attribution](https://github.com/SquirmyWormy275/apple1/wiki/Artwork-and-Attribution)
-
-<!-- Published from source wiki/For-Builders.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->

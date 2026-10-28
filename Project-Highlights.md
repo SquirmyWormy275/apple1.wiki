@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # Project highlights: engineering and evidence
 
 **Project by [Alex Kaper](https://github.com/SquirmyWormy275).** This page is a
@@ -82,4 +84,11 @@ does not establish a scientific finding.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Next: architecture and source tour](https://github.com/SquirmyWormy275/apple1/wiki/Architecture) · [Try the demonstration](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md)
 
-<!-- Published from source wiki/Project-Highlights.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->
+## Teaching backed by execution
+
+The expanded [textbook](https://github.com/SquirmyWormy275/apple1/wiki/Textbook) includes 100 runnable labs,
+raw captures, exercises and worked answers. Its [technical review](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/review.md)
+records assembler, retrieval and teaching corrections discovered during use.
+[Native Pi verification](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/validation/README.md) reproduced every
+lab and passed the full 439-test suite. Fresh model records retain successful
+tutoring, rejected proposals and the source changes behind a corrected answer.

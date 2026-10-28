@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # Artwork and attribution
 
 The visual direction draws on early terminal computing, while original project
@@ -25,5 +27,3 @@ The software also builds on third-party components, including
 when describing what the project implements and what it reuses.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: builder guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Builders) · [Related: project highlights](https://github.com/SquirmyWormy275/apple1/wiki/Project-Highlights)
-
-<!-- Published from source wiki/Artwork-and-Attribution.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->

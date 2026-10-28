@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # Reproducing results
 
 There are three different activities here: running a software demonstration,
@@ -49,5 +51,3 @@ private deployment configuration, SSD state, or model store and is not a request
 to repeat commissioning.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: experiments](https://github.com/SquirmyWormy275/apple1/wiki/Experiments-and-Discoveries) · [Next: researcher guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Researchers)
-
-<!-- Published from source wiki/Reproducing-Results.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->

@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # For researchers
 
 NEURAL1 provides a constrained, inspectable setting for studying model behavior.
@@ -42,5 +44,3 @@ records the foundation's methods and limitations; use
 [current status](https://github.com/SquirmyWormy275/apple1/blob/main/docs/STATUS.md) for later operational progress.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: reproducing results](https://github.com/SquirmyWormy275/apple1/wiki/Reproducing-Results) · [Next: negative results](https://github.com/SquirmyWormy275/apple1/wiki/Negative-Results)
-
-<!-- Published from source wiki/For-Researchers.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->

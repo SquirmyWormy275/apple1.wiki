@@ -1,3 +1,5 @@
+<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+
 # What is NEURAL1?
 
 NEURAL1 is a lab for studying what small language models can do with a very
@@ -50,5 +52,3 @@ The [initial methods report](https://github.com/SquirmyWormy275/apple1/blob/main
 is a dated foundation document, not a current deployment report.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: first demonstration](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md) · [Next: architecture](https://github.com/SquirmyWormy275/apple1/wiki/Architecture)
-
-<!-- Published from source wiki/What-is-NEURAL1.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->
