@@ -9,6 +9,14 @@ live in `docs/`; the [project map](https://github.com/SquirmyWormy275/apple1/blo
 These pages are versioned in the repository's `wiki/` folder and can be read
 directly on GitHub or in a checkout.
 
+## Work through the textbook
+
+The [worked textbook](https://github.com/SquirmyWormy275/apple1/wiki/Textbook) provides 13 teaching chapters,
+companions for all 42 lessons, eight local-model labs, and 36 feature examples.
+Its 86 runnable examples include captured output and images. The
+[coverage register](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/coverage.md) distinguishes actual host/virtual
+execution, fixtures, retained native records, and operator-only procedures.
+
 ## First visit: follow this route
 
 | Step | Page | What you will get |
@@ -49,4 +57,4 @@ for their scope and remaining work.
 
 [Project home](https://github.com/SquirmyWormy275/apple1/blob/main/README.md) · [Next: your first five minutes](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md)
 
-<!-- Published from source wiki/Home.md at bc68f50be7bf087ec390fe6221bfaf49c8adedbb. -->
+<!-- Published from wiki/Home.md at 0232d31f7ff46993a5c475cf43f0553329d9a947. -->
