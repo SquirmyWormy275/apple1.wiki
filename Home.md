@@ -1,6 +1,8 @@
-<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+<!-- Published from repository source cc08b2fc75c12de92c09dea0f6dd21403f1bb8fa, wiki/Home.md; edit the canonical repository page. -->
 
 # Apple-1 project wiki
+
+[Worked textbook: 15 chapters, 110 labs, BASIC and the card edition](https://github.com/SquirmyWormy275/apple1/wiki/Textbook)
 
 Welcome. This project combines a Replica 1 Plus collection, Apple-1 programming
 lessons, and NEURAL1: a software lab that asks small language models to work
@@ -13,10 +15,10 @@ directly on GitHub or in a checkout.
 
 ## Work through the textbook
 
-The [worked textbook](https://github.com/SquirmyWormy275/apple1/wiki/Textbook) provides 13 teaching chapters,
+The [worked textbook](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/README.md) provides 15 teaching chapters,
 companions for all 42 lessons, eight local-model labs, and 36 feature examples.
-Its 100 runnable examples include captured output and images, deeper CPU
-tutorials, and fresh local-model/Pi records. Use the
+Its 110 runnable examples include captured output and images, deeper CPU
+tutorials, six real BASIC programs, four card labs, and fresh local-model/Pi records. Use the
 [course guide](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/course-guide.md) or
 [native walkthrough](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/native/README.md). The
 [coverage register](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/coverage.md) distinguishes actual host/virtual
