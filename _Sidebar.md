@@ -25,5 +25,6 @@
 ### BASIC, card and physical build
 
 - [Real Integer BASIC](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/reference/basic.md)
+- [Installed CF-card library](CF-Card-Library)
 - [Core card build and reader](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/README.md)
 - [Physical build storyboard](https://github.com/SquirmyWormy275/apple1/blob/main/docs/hardware/build-storyboard/README.md)

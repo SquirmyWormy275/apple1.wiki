@@ -1,4 +1,4 @@
-<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+<!-- CF navigation updated from repository source e4ed0b81740db8c878773292730e7867feb813d6; existing wiki presentation preserved. -->
 
 # Development journal
 
@@ -13,6 +13,7 @@ provide the detailed history.
 | September 10, 2026 | Native Pi commissioning closed with retained lifecycle, storage, startup, and local inference evidence | [Pi closeout](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md) |
 | September 16, 2026 | Pi implementation and documentation were integrated; lesson navigation was reconciled | [Repository integration records](https://github.com/SquirmyWormy275/apple1/blob/main/docs/repository/README.md) |
 | October 5, 2026 | R04 was locked as the wooden enclosure design reference | [R04 enclosure record](https://github.com/SquirmyWormy275/apple1/blob/main/docs/hardware/enclosure/README.md) |
+| October 28, 2026 | The reviewed core and full reading supplements were combined, loaded onto the original CF card, and verified by complete readback | [CF installation audit](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/AUDIT-2026-10-28.md) and [reading guide](https://github.com/SquirmyWormy275/apple1/wiki/CF-Card-Library) |
 
 The [Pi post-boot run](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md#post-boot-run-and-hashes)
 began September 10 in Pacific time and September 11 in UTC. Those dates describe

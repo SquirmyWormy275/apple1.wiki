@@ -1,4 +1,4 @@
-<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+<!-- CF navigation updated from repository source e4ed0b81740db8c878773292730e7867feb813d6; existing wiki presentation preserved. -->
 
 # Project wiki
 
@@ -10,6 +10,7 @@ are reviewed with the implementation.
   → [What is NEURAL1?](https://github.com/SquirmyWormy275/apple1/wiki/What-is-NEURAL1) → [Architecture](https://github.com/SquirmyWormy275/apple1/wiki/Architecture)
   → [Experiments](https://github.com/SquirmyWormy275/apple1/wiki/Experiments-and-Discoveries).
 - **Technical review:** [project highlights and evidence](https://github.com/SquirmyWormy275/apple1/wiki/Project-Highlights).
+- **CF card:** [installed library and loading guide](https://github.com/SquirmyWormy275/apple1/wiki/CF-Card-Library).
 - **Hands-on work:** [builder guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Builders) or [researcher guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Researchers).
 
 [Project home](https://github.com/SquirmyWormy275/apple1/blob/main/README.md) · [Current status](https://github.com/SquirmyWormy275/apple1/blob/main/docs/STATUS.md) · [Full document directory](https://github.com/SquirmyWormy275/apple1/blob/main/docs/PROJECT-MAP.md)

@@ -1,4 +1,4 @@
-<!-- Published from repository source 47e302586e3428c023e2603d5c75f835d34f6f5b; edit the canonical repository page. -->
+<!-- CF navigation updated from repository source e4ed0b81740db8c878773292730e7867feb813d6; existing wiki presentation preserved. -->
 
 # For builders and collection visitors
 
@@ -14,8 +14,7 @@ physical integration work.
 
 The [RAM-only software library](https://github.com/SquirmyWormy275/apple1/blob/main/docs/apple1-software-library.md) and
 [emulator guide](https://github.com/SquirmyWormy275/apple1/blob/main/docs/emulator-demo-guide.md) explain the small example
-programs. [CF source control](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/README.md) explains preserved baselines,
-reviewed sources, and host-side staging; the exporter does not write a card.
+programs. [The CF-card library](https://github.com/SquirmyWormy275/apple1/wiki/CF-Card-Library) now has a verified media installation: 50 main books, six saved BASIC programs, full supplemental readings and the original six files. The [loading guide](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/DEPLOYMENT.md) explains the `$0800` main reader and `$1000` supplements. The [dated receipt](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/AUDIT-2026-10-28.md) records the storage checks; physical Replica display/keyboard acceptance remains pending.
 
 ## Explore the enclosure and collection
 

@@ -1,4 +1,4 @@
-<!-- Published from repository source cc08b2fc75c12de92c09dea0f6dd21403f1bb8fa, wiki/Home.md; edit the canonical repository page. -->
+<!-- CF navigation updated from repository source e4ed0b81740db8c878773292730e7867feb813d6; existing wiki presentation preserved. -->
 
 # Apple-1 project wiki
 
@@ -44,6 +44,7 @@ before the demonstration. You can read the lessons without installing software.
 |---|---|
 | Review the project's technical work | [Project highlights](https://github.com/SquirmyWormy275/apple1/wiki/Project-Highlights): problem, design decisions, implementation, and evidence |
 | Learn programming and early computing | [Field Library](https://github.com/SquirmyWormy275/apple1/blob/main/docs/field-library/README.md): lesson order, levels, times, and prerequisites |
+| Read the physical CF-card edition | [CF-card library](https://github.com/SquirmyWormy275/apple1/wiki/CF-Card-Library): contents, keys, loading, preserved originals and verification |
 | Explore hardware, collection history, or the enclosure | [For builders](https://github.com/SquirmyWormy275/apple1/wiki/For-Builders) |
 | Design or interpret an experiment | [For researchers](https://github.com/SquirmyWormy275/apple1/wiki/For-Researchers) |
 | Operate an existing Pi installation | [Operator guide](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/operations/terminal-application.md) and [deployment status](https://github.com/SquirmyWormy275/apple1/blob/main/docs/STATUS.md#neural1-on-the-pi) |
