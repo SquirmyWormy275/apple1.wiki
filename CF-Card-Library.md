@@ -81,6 +81,9 @@ original full card image remains separately preserved in Git LFS.
 These storage and firmware-model results do not establish display, keyboard,
 timing, electrical or serial operation on the physical Replica. That acceptance
 remains open, alongside the [physical integration record](https://github.com/SquirmyWormy275/apple1/blob/main/docs/STATUS.md#physical-replica-and-propeller).
+The [next-agent handoff](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/HARDWARE-HANDOFF.md) gives the exact remaining
+reader/BASIC trials, photo/video checklist and publication steps for the finished
+setup. The card installation is complete; the serial fault remains separate.
 
 [Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Builder guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Builders) ·
 [Installation audit](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/AUDIT-2026-10-28.md)
