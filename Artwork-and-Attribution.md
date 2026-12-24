@@ -11,13 +11,13 @@ to redistribute it.
 
 | Need | Read |
 |---|---|
-| Understand the visual language | [Design language](https://github.com/SquirmyWormy275/apple1/blob/main/docs/visual-system/design-language.md) |
-| Inspect original project art and provenance | [Art directory guide](https://github.com/SquirmyWormy275/apple1/blob/main/art/README.md) |
-| Understand historical visual references | [Heritage-art record](https://github.com/SquirmyWormy275/apple1/blob/main/docs/visual-system/heritage-art.md) |
-| Check permission and release requirements | [Rights-clearance workflow](https://github.com/SquirmyWormy275/apple1/blob/main/docs/visual-system/rights-clearance-workflow.md) |
-| Review display images and their sources | [Image-rights ledger](https://github.com/SquirmyWormy275/apple1/blob/main/docs/peripherals/displays/image-rights-ledger.md) |
+| Understand the visual language | [Design language](https://github.com/akaper275/apple1/blob/main/docs/visual-system/design-language.md) |
+| Inspect original project art and provenance | [Art directory guide](https://github.com/akaper275/apple1/blob/main/art/README.md) |
+| Understand historical visual references | [Heritage-art record](https://github.com/akaper275/apple1/blob/main/docs/visual-system/heritage-art.md) |
+| Check permission and release requirements | [Rights-clearance workflow](https://github.com/akaper275/apple1/blob/main/docs/visual-system/rights-clearance-workflow.md) |
+| Review display images and their sources | [Image-rights ledger](https://github.com/akaper275/apple1/blob/main/docs/peripherals/displays/image-rights-ledger.md) |
 
-David Schmenk's [Apple1-Slideshow](https://github.com/SquirmyWormy275/apple1/blob/main/docs/reference/apple1-slideshow.md) is a
+David Schmenk's [Apple1-Slideshow](https://github.com/akaper275/apple1/blob/main/docs/reference/apple1-slideshow.md) is a
 pinned heritage reference. Its redistribution license has not been established;
 its artwork is not vendored here. Keep original project material and historical
 references distinguishable in presentations and exports.
@@ -26,4 +26,4 @@ The software also builds on third-party components, including
 [Py65](https://github.com/mnaberez/py65). Use the source and provenance records
 when describing what the project implements and what it reuses.
 
-[Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: builder guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Builders) · [Related: project highlights](https://github.com/SquirmyWormy275/apple1/wiki/Project-Highlights)
+[Wiki home](https://github.com/akaper275/apple1/wiki/Home) · [Previous: builder guide](https://github.com/akaper275/apple1/wiki/For-Builders) · [Related: project highlights](https://github.com/akaper275/apple1/wiki/Project-Highlights)

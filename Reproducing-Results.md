@@ -8,7 +8,7 @@ one that matches your goal.
 
 ## 1. Try the repeatable software demonstration
 
-Follow the [setup walkthrough](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md). With its
+Follow the [setup walkthrough](https://github.com/akaper275/apple1/blob/main/docs/neural1/getting-started.md). With its
 virtual environment active, run this from the checkout root:
 
 ```bash
@@ -39,15 +39,15 @@ its exact model identity, generation settings, seed, prompts, runtime revision,
 snapshots, and analysis version. A template registry intentionally lacks the
 metadata needed to execute a real campaign.
 
-Begin with the [reproducibility procedure](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/research/reproducibility.md)
-and [model qualification](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/research/pilot-001/reproducibility.md).
-Review the [experimental controls](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/research/experimental-controls.md)
+Begin with the [reproducibility procedure](https://github.com/akaper275/apple1/blob/main/docs/neural1/research/reproducibility.md)
+and [model qualification](https://github.com/akaper275/apple1/blob/main/docs/neural1/research/pilot-001/reproducibility.md).
+Review the [experimental controls](https://github.com/akaper275/apple1/blob/main/docs/neural1/research/experimental-controls.md)
 before making changes. Exact replay uses recorded prompt/agent/seed tuples;
 missing recordings must fail rather than invent a replacement response.
 
-The Pi's [acceptance record](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md)
+The Pi's [acceptance record](https://github.com/akaper275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md)
 identifies its installed release. A fresh source checkout does not include the
 private deployment configuration, SSD state, or model store and is not a request
 to repeat commissioning.
 
-[Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: experiments](https://github.com/SquirmyWormy275/apple1/wiki/Experiments-and-Discoveries) · [Next: researcher guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Researchers)
+[Wiki home](https://github.com/akaper275/apple1/wiki/Home) · [Previous: experiments](https://github.com/akaper275/apple1/wiki/Experiments-and-Discoveries) · [Next: researcher guide](https://github.com/akaper275/apple1/wiki/For-Researchers)

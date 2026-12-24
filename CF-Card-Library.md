@@ -5,7 +5,7 @@
 The original Lexar card now holds the reviewed lesson library, saved BASIC
 programs, full teaching supplements and the six programs supplied with it.
 The October 28 edition contains **386 files**. Its complete readback matches
-the checked build. [Inventory and evidence](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/AUDIT-2026-10-28.md).
+the checked build. [Inventory and evidence](https://github.com/akaper275/apple1/blob/main/cf-card/AUDIT-2026-10-28.md).
 
 ## Start with the main books
 
@@ -20,21 +20,21 @@ On a working Replica 1 Plus/CFFA1, using its keyboard:
 
 The main reader loads each selected book. The 50 books include all 42 lesson
 readings, activities, text worksheets and answers, six lab guides, the index
-and the 39-plate board atlas. The [core page sources](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/education/pages)
-and [reader contract](https://github.com/SquirmyWormy275/apple1/blob/main/software/card-reader/README.md) explain what was built.
+and the 39-plate board atlas. The [core page sources](https://github.com/akaper275/apple1/blob/main/cf-card/education/pages)
+and [reader contract](https://github.com/akaper275/apple1/blob/main/software/card-reader/README.md) explain what was built.
 
 ## Find the full supporting material
 
 | You want to read | Card folder | Online route |
 |---|---|---|
-| All 15 textbook chapters and course guides | `TEXTBOOK` | [Textbook](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/README.md) |
-| All 42 worked companions | `WORKED` | [Lesson index](https://github.com/SquirmyWormy275/apple1/blob/main/docs/field-library/README.md) |
-| Complete additional labs and their captured outputs | `FEATURES`, `RUNS` | [All 110 examples](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/coverage.md) |
-| Teacher guide, worksheets, visitor tours and annotations | `TEACHERS` | [Teacher material](https://github.com/SquirmyWormy275/apple1/blob/main/docs/field-library/teacher-materials/README.md) |
-| Full source/status notes, shared citations and glossary | `NOTES`, `REFERENCE` | [Review and source records](https://github.com/SquirmyWormy275/apple1/blob/main/docs/field-library/review/README.md) |
-| Text art and portal | `ART` | [Artwork](https://github.com/SquirmyWormy275/apple1/blob/main/art/README.md) |
-| Existing line-input RAM demonstrations | `RAMDEMOS` | [Program guide](https://github.com/SquirmyWormy275/apple1/blob/main/software/ram-only/README.md) |
-| Exact code, text, figures, tools and tests | `HOSTSRC` | [Download the built package](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/releases/README.md) |
+| All 15 textbook chapters and course guides | `TEXTBOOK` | [Textbook](https://github.com/akaper275/apple1/blob/main/docs/textbook/README.md) |
+| All 42 worked companions | `WORKED` | [Lesson index](https://github.com/akaper275/apple1/blob/main/docs/field-library/README.md) |
+| Complete additional labs and their captured outputs | `FEATURES`, `RUNS` | [All 110 examples](https://github.com/akaper275/apple1/blob/main/docs/textbook/coverage.md) |
+| Teacher guide, worksheets, visitor tours and annotations | `TEACHERS` | [Teacher material](https://github.com/akaper275/apple1/blob/main/docs/field-library/teacher-materials/README.md) |
+| Full source/status notes, shared citations and glossary | `NOTES`, `REFERENCE` | [Review and source records](https://github.com/akaper275/apple1/blob/main/docs/field-library/review/README.md) |
+| Text art and portal | `ART` | [Artwork](https://github.com/akaper275/apple1/blob/main/art/README.md) |
+| Existing line-input RAM demonstrations | `RAMDEMOS` | [Program guide](https://github.com/akaper275/apple1/blob/main/software/ram-only/README.md) |
+| Exact code, text, figures, tools and tests | `HOSTSRC` | [Download the built package](https://github.com/akaper275/apple1/blob/main/cf-card/releases/README.md) |
 
 For a supplemental reader, enter `9000R`, select the root with an empty `P`,
 then choose its folder with `P`. Load `INDEX` with `L`, accept **`$1000`**,
@@ -47,13 +47,13 @@ programs. Extract them on a modern computer with CiderPress. The ZIP preserves
 exact spelling, case-sensitive code, links and PNG/GIF figures. Display copies
 use uppercase glyphs and `!` borders. Python and local-model inference run on
 the host. Model weights and the large scanned-manual collection remain host
-resources. [Full loading and reconstruction guide](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/DEPLOYMENT.md).
+resources. [Full loading and reconstruction guide](https://github.com/akaper275/apple1/blob/main/cf-card/DEPLOYMENT.md).
 
 ## Run the saved BASIC lessons
 
 `BASICLABS` contains **HELLO, CONVERT, SUM, SORT, QUIZ and PATTERN** as genuine
 CFFA1 BA1 files. Follow **BASICGUIDE** in the main reader and the
-[Integer BASIC reference](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/reference/basic.md) for startup and
+[Integer BASIC reference](https://github.com/akaper275/apple1/blob/main/docs/textbook/reference/basic.md) for startup and
 saved-program loading. These files restore BASIC state; cold-starting BASIC
 after loading would clear the program. Save your work before starting the
 book reader, which replaces the same RAM region.
@@ -62,7 +62,7 @@ book reader, which replaces the same RAM region.
 
 `UTILITIES` retains BASIC and the CFFA ROM/flasher/updater artifacts. `GAMES`
 retains Lunar and Star Trek. All six are unchanged and
-[individually downloadable with hashes and ProDOS metadata](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/original/README.md).
+[individually downloadable with hashes and ProDOS metadata](https://github.com/akaper275/apple1/blob/main/cf-card/original/README.md).
 Maintenance files are preserved legacy objects, not lesson launchers. The
 original full card image remains separately preserved in Git LFS.
 
@@ -80,12 +80,12 @@ original full card image remains separately preserved in Git LFS.
 
 These storage and firmware-model results do not establish display, keyboard,
 timing, electrical or serial operation on the physical Replica. That acceptance
-remains open, alongside the [physical integration record](https://github.com/SquirmyWormy275/apple1/blob/main/docs/STATUS.md#physical-replica-and-propeller).
-The [next-agent handoff](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/HARDWARE-HANDOFF.md) gives the exact remaining
+remains open, alongside the [physical integration record](https://github.com/akaper275/apple1/blob/main/docs/STATUS.md#physical-replica-and-propeller).
+The [next-agent handoff](https://github.com/akaper275/apple1/blob/main/cf-card/HARDWARE-HANDOFF.md) gives the exact remaining
 reader/BASIC trials, photo/video checklist and publication steps for the finished
 setup. The card installation is complete; the serial fault remains separate in
-[repair issue #17](https://github.com/SquirmyWormy275/apple1/issues/17) and the
-[bounded repair plan](https://github.com/SquirmyWormy275/apple1/blob/main/docs/hardware/replica-repair-plan.md).
+[repair issue #17](https://github.com/akaper275/apple1/issues/17) and the
+[bounded repair plan](https://github.com/akaper275/apple1/blob/main/docs/hardware/replica-repair-plan.md).
 
-[Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Builder guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Builders) ·
-[Installation audit](https://github.com/SquirmyWormy275/apple1/blob/main/cf-card/AUDIT-2026-10-28.md)
+[Wiki home](https://github.com/akaper275/apple1/wiki/Home) · [Builder guide](https://github.com/akaper275/apple1/wiki/For-Builders) ·
+[Installation audit](https://github.com/akaper275/apple1/blob/main/cf-card/AUDIT-2026-10-28.md)

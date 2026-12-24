@@ -2,9 +2,9 @@
 
 # Project highlights: engineering and evidence
 
-**Project by [Alex Kaper](https://github.com/SquirmyWormy275).** This page is a
+**Project by [Alex Kaper](https://github.com/akaper275).** This page is a
 short technical review of the problem, the implemented work, and the evidence
-available to inspect. Start with the [demonstration](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md)
+available to inspect. Start with the [demonstration](https://github.com/akaper275/apple1/blob/main/docs/neural1/getting-started.md)
 if you want to run an example first.
 
 ## The problem
@@ -33,16 +33,16 @@ original project inventions.
 
 | Engineering problem | Approach | Implementation and checks |
 |---|---|---|
-| Model text can claim success without valid execution | Restrict the command surface; evaluate actual machine behavior separately | [Virtual world](https://github.com/SquirmyWormy275/apple1/blob/main/neural1/world.py), [family evaluator](https://github.com/SquirmyWormy275/apple1/blob/main/neural1/family_runner.py), [runtime tests](https://github.com/SquirmyWormy275/apple1/blob/main/tests/test_neural1_runtime.py) |
-| Model work may be interrupted or restarted | Save atomic checkpoints, retain transcripts and snapshots, and resume with the recorded effective registry | [Campaign engine](https://github.com/SquirmyWormy275/apple1/blob/main/neural1/campaign.py), [resume regression tests](https://github.com/SquirmyWormy275/apple1/blob/main/tests/test_neural1_resume_protocol.py) |
-| A deployment can lose its storage or exhaust resources | Verify storage identity and paths, supervise bounded workers, and refuse fallback writes | [Deployment checks](https://github.com/SquirmyWormy275/apple1/blob/main/neural1/deployment.py), [application](https://github.com/SquirmyWormy275/apple1/blob/main/neural1/application.py), [storage tests](https://github.com/SquirmyWormy275/apple1/blob/main/tests/test_deployment_storage.py) |
-| A result needs a traceable basis | Link claims to evidence, retain content hashes, and verify export contents | [META persistence](https://github.com/SquirmyWormy275/apple1/blob/main/neural1/meta_store.py), [bundles](https://github.com/SquirmyWormy275/apple1/blob/main/neural1/bundle.py), [bundle tests](https://github.com/SquirmyWormy275/apple1/blob/main/tests/test_neural1_campaign_bundle.py) |
-| New readers need an approachable first step | Provide a model-free walkthrough, ordered lesson packets, contextual help, and readable console output | [Walkthrough](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md), [Field Library](https://github.com/SquirmyWormy275/apple1/blob/main/docs/field-library/README.md), [console tests](https://github.com/SquirmyWormy275/apple1/blob/main/tests/test_neural1_console_usability.py) |
+| Model text can claim success without valid execution | Restrict the command surface; evaluate actual machine behavior separately | [Virtual world](https://github.com/akaper275/apple1/blob/main/neural1/world.py), [family evaluator](https://github.com/akaper275/apple1/blob/main/neural1/family_runner.py), [runtime tests](https://github.com/akaper275/apple1/blob/main/tests/test_neural1_runtime.py) |
+| Model work may be interrupted or restarted | Save atomic checkpoints, retain transcripts and snapshots, and resume with the recorded effective registry | [Campaign engine](https://github.com/akaper275/apple1/blob/main/neural1/campaign.py), [resume regression tests](https://github.com/akaper275/apple1/blob/main/tests/test_neural1_resume_protocol.py) |
+| A deployment can lose its storage or exhaust resources | Verify storage identity and paths, supervise bounded workers, and refuse fallback writes | [Deployment checks](https://github.com/akaper275/apple1/blob/main/neural1/deployment.py), [application](https://github.com/akaper275/apple1/blob/main/neural1/application.py), [storage tests](https://github.com/akaper275/apple1/blob/main/tests/test_deployment_storage.py) |
+| A result needs a traceable basis | Link claims to evidence, retain content hashes, and verify export contents | [META persistence](https://github.com/akaper275/apple1/blob/main/neural1/meta_store.py), [bundles](https://github.com/akaper275/apple1/blob/main/neural1/bundle.py), [bundle tests](https://github.com/akaper275/apple1/blob/main/tests/test_neural1_campaign_bundle.py) |
+| New readers need an approachable first step | Provide a model-free walkthrough, ordered lesson packets, contextual help, and readable console output | [Walkthrough](https://github.com/akaper275/apple1/blob/main/docs/neural1/getting-started.md), [Field Library](https://github.com/akaper275/apple1/blob/main/docs/field-library/README.md), [console tests](https://github.com/akaper275/apple1/blob/main/tests/test_neural1_console_usability.py) |
 
-The [architecture guide](https://github.com/SquirmyWormy275/apple1/wiki/Architecture) connects these modules into one flow.
-The [off-device CI workflow](https://github.com/SquirmyWormy275/apple1/blob/main/.github/workflows/ci.yml) checks lint, types,
+The [architecture guide](https://github.com/akaper275/apple1/wiki/Architecture) connects these modules into one flow.
+The [off-device CI workflow](https://github.com/akaper275/apple1/blob/main/.github/workflows/ci.yml) checks lint, types,
 tests, repository links/schemas/provenance, a deterministic demo, and tracked-file
-cleanliness. [GitHub Actions](https://github.com/SquirmyWormy275/apple1/actions/workflows/ci.yml)
+cleanliness. [GitHub Actions](https://github.com/akaper275/apple1/actions/workflows/ci.yml)
 provides the run-specific results.
 
 ## Recorded outcomes
@@ -50,22 +50,22 @@ provides the run-specific results.
 - **Native local inference:** the September 10 Pi closeout records a post-boot
   Phi4-mini run with three responses and eight accepted commands. Independent
   replay matched its recorded program output. See the
-  [run evidence](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md#post-boot-run-and-hashes).
+  [run evidence](https://github.com/akaper275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md#post-boot-run-and-hashes).
 - **Recovery and startup:** the closeout records cancellation/same-ID resume,
   persistent META/export reopening, refusal when the expected SSD was absent,
   and provider startup after the operator connected the SSD. See
-  [storage and recovery](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md#storage-startup-and-recovery).
+  [storage and recovery](https://github.com/akaper275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md#storage-startup-and-recovery).
 - **Honest negative results:** Pilot 001 retained six completed cells out of 45,
   a thermal stop, and zero strict-parser acceptances across 156 turns. See
-  [the report and its interpretation](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/research/pilot-001/README.md).
-- **Educational material:** the [Field Library](https://github.com/SquirmyWormy275/apple1/blob/main/docs/field-library/README.md)
+  [the report and its interpretation](https://github.com/akaper275/apple1/blob/main/docs/neural1/research/pilot-001/README.md).
+- **Educational material:** the [Field Library](https://github.com/akaper275/apple1/blob/main/docs/field-library/README.md)
   contains 42 packets with source notes, activities, answers, and review status.
   Catalog presence does not imply all packets passed review or physical deployment.
 
 These are bounded observations from retained records, not a current hardware
 health check or a broad scientific-discovery claim. Public extracts omit private
 configuration and raw private logs; their
-[evidence index](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/operations/evidence/pi-closeout-2026-09-10/README.md)
+[evidence index](https://github.com/akaper275/apple1/blob/main/docs/neural1/operations/evidence/pi-closeout-2026-09-10/README.md)
 explains the relationship to retained originals.
 
 ## Remaining work and tradeoffs
@@ -77,18 +77,18 @@ small; missing historical prices stay unknown. The R04 design retains fitting
 checks. Source usability improvements require separate deployment before they
 exist on the commissioned Pi.
 
-The [current-status page](https://github.com/SquirmyWormy275/apple1/blob/main/docs/STATUS.md) distinguishes these workstreams.
-[Negative results](https://github.com/SquirmyWormy275/apple1/wiki/Negative-Results) and the
-[researcher guide](https://github.com/SquirmyWormy275/apple1/wiki/For-Researchers) explain why successful execution alone
+The [current-status page](https://github.com/akaper275/apple1/blob/main/docs/STATUS.md) distinguishes these workstreams.
+[Negative results](https://github.com/akaper275/apple1/wiki/Negative-Results) and the
+[researcher guide](https://github.com/akaper275/apple1/wiki/For-Researchers) explain why successful execution alone
 does not establish a scientific finding.
 
-[Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Next: architecture and source tour](https://github.com/SquirmyWormy275/apple1/wiki/Architecture) · [Try the demonstration](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md)
+[Wiki home](https://github.com/akaper275/apple1/wiki/Home) · [Next: architecture and source tour](https://github.com/akaper275/apple1/wiki/Architecture) · [Try the demonstration](https://github.com/akaper275/apple1/blob/main/docs/neural1/getting-started.md)
 
 ## Teaching backed by execution
 
-The expanded [textbook](https://github.com/SquirmyWormy275/apple1/wiki/Textbook) includes 100 runnable labs,
-raw captures, exercises and worked answers. Its [technical review](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/review.md)
+The expanded [textbook](https://github.com/akaper275/apple1/wiki/Textbook) includes 100 runnable labs,
+raw captures, exercises and worked answers. Its [technical review](https://github.com/akaper275/apple1/blob/main/docs/textbook/review.md)
 records assembler, retrieval and teaching corrections discovered during use.
-[Native Pi verification](https://github.com/SquirmyWormy275/apple1/blob/main/docs/textbook/validation/README.md) reproduced every
+[Native Pi verification](https://github.com/akaper275/apple1/blob/main/docs/textbook/validation/README.md) reproduced every
 lab and passed the full 439-test suite. Fresh model records retain successful
 tutoring, rejected proposals and the source changes behind a corrected answer.

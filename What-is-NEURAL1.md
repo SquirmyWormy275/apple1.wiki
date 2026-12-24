@@ -16,7 +16,7 @@ A model might propose bytes that store a number in memory. The runtime executes
 the bytes and records what happened. If the model says it succeeded but the
 memory or execution result disagrees, the execution record determines the result.
 
-The [first demonstration](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md) makes this concrete:
+The [first demonstration](https://github.com/akaper275/apple1/blob/main/docs/neural1/getting-started.md) makes this concrete:
 a fixed test program stores 42, and a second participant reads `2A`, its
 hexadecimal representation. Fixed responses make that demo repeatable without
 downloading a model.
@@ -41,14 +41,14 @@ downloading a model.
 ## What has been demonstrated?
 
 The runtime, console, and five experiment paths are implemented. The
-[Pi closeout](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md) records native
+[Pi closeout](https://github.com/akaper275/apple1/blob/main/docs/neural1/operations/pi-closeout-2026-09-10.md) records native
 local inference and recoverable operation. The
-[experiment guide](https://github.com/SquirmyWormy275/apple1/wiki/Experiments-and-Discoveries) explains the results separately
+[experiment guide](https://github.com/akaper275/apple1/wiki/Experiments-and-Discoveries) explains the results separately
 from the research ambitions. Scientific discovery, a complete replacement
 Monitor, and physical Replica qualification are not established by these runs.
 
-For the detailed description, see the [NEURAL1 overview](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/README.md).
-The [initial methods report](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/publications/technical-report.md)
+For the detailed description, see the [NEURAL1 overview](https://github.com/akaper275/apple1/blob/main/docs/neural1/README.md).
+The [initial methods report](https://github.com/akaper275/apple1/blob/main/docs/neural1/publications/technical-report.md)
 is a dated foundation document, not a current deployment report.
 
-[Wiki home](https://github.com/SquirmyWormy275/apple1/wiki/Home) · [Previous: first demonstration](https://github.com/SquirmyWormy275/apple1/blob/main/docs/neural1/getting-started.md) · [Next: architecture](https://github.com/SquirmyWormy275/apple1/wiki/Architecture)
+[Wiki home](https://github.com/akaper275/apple1/wiki/Home) · [Previous: first demonstration](https://github.com/akaper275/apple1/blob/main/docs/neural1/getting-started.md) · [Next: architecture](https://github.com/akaper275/apple1/wiki/Architecture)
